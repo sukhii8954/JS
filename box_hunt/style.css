@@ -1,0 +1,15 @@
+#play-area {
+    width: 500px;
+    height: 300px;
+    position: relative;
+    border: 2px solid black;
+    
+}
+
+#red-box{
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    position: absolute;
+    display: none;
+}

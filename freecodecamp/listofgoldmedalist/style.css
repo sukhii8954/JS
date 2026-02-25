@@ -1,0 +1,61 @@
+:root {
+  --light: #ffffff;
+  --dark: #000000;
+
+  --background: var(--light);
+  --text: var(--dark);
+
+  --romantic: "La Belle Aurore", cursive;
+  --scary: "Creepster", cursive;
+  --military: "Black Ops One", cursive;
+  --fantasy: "MedievalSharp", cursive;
+  --superhero: "Bangers", cursive;
+  --cowboy: "Rye", cursive;
+  --space: "Orbitron", sans-serif;
+
+  --font: var(--romantic); /* default */
+}
+
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+
+.data{
+
+    box-sizing: border-box;
+    margin: 20px 10px;
+}
+
+img{
+    height: 30%;
+    width: 30%;
+    display: block;
+    border: 2px solid black;
+}
+
+#contact {
+    width: 250px;
+}
+
+#contact input,
+#contact button {
+    width: 80%;
+    box-sizing: border-box;
+}
+
+input{
+    padding: 6px;
+    margin-bottom: 10px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    cursor: pointer;
+}
+
